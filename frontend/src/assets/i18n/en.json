@@ -1,0 +1,129 @@
+{
+  "NAV": {
+    "CATALOG": "Catalog",
+    "LOGIN": "Sign in",
+    "LOGOUT": "Sign out",
+    "GREETING": "Hi, {{name}}",
+    "LANG_ES": "ES",
+    "LANG_EN": "EN",
+    "LANG_PT": "PT"
+  },
+  "BRAND": {
+    "TAGLINE": "Food Delivery",
+    "NAME": "Gourmet"
+  },
+  "FOOTER": {
+    "COPYRIGHT": "© {{year}} Gourmet",
+    "TAGLINE": "Fast Food Style • Minimal • Smooth"
+  },
+  "CATALOG": {
+    "TITLE": "Gourmet Catalog",
+    "SUBTITLE": "Explore gourmet burgers, craft drinks, desserts, premium meats and à la carte dishes.",
+    "SEARCH_LABEL": "Search",
+    "SEARCH_PLACEHOLDER": "Truffle, cheesecake, ramen…",
+    "FILTER_LABEL": "Filter",
+    "ALL": "All",
+    "RESULTS": "results",
+    "HINT": "Hover + transitions • Responsive grid",
+    "NO_RESULTS_TITLE": "No results",
+    "NO_RESULTS_DESC": "Try another term or category."
+  },
+  "CATEGORY": {
+    "BURGER": "Burger",
+    "DRINK": "Drink",
+    "DESSERT": "Dessert",
+    "PREMIUM_MEAT": "Premium Meat",
+    "MAIN_COURSE": "À la carte"
+  },
+  "CATEGORY_PLURAL": {
+    "BURGER": "Burgers",
+    "DRINK": "Drinks",
+    "DESSERT": "Desserts",
+    "PREMIUM_MEAT": "Meats",
+    "MAIN_COURSE": "À la carte"
+  },
+  "PRODUCT": {
+    "AVAILABLE": "Available",
+    "NOT_AVAILABLE": "Unavailable",
+    "VIEW_DETAIL": "View details →",
+    "ADD": "Add",
+    "CLOSE": "Close"
+  },
+  "AUTH": {
+    "LOGIN": {
+      "TITLE": "Access your account",
+      "SUBTITLE": "Enter your credentials to manage your orders.",
+      "EMAIL": "Email",
+      "EMAIL_PLACEHOLDER": "you@email.com",
+      "PASSWORD": "Password",
+      "BUTTON": "Sign in",
+      "PROCESSING": "Processing…",
+      "FORGOT": "Forgot password",
+      "CREATE_ACCOUNT": "Create account",
+      "INVALID_CREDENTIALS": "Invalid credentials"
+    },
+    "FORGOT_MODAL": {
+      "BADGE": "RF3 • Forgot Password",
+      "TITLE": "Reset password",
+      "DESC": "Enter your email. We'll send you a temporary password.",
+      "EMAIL_LABEL": "Email",
+      "SEND": "Send instructions",
+      "SENDING": "Sending..."
+    },
+    "FORGOT_PAGE": {
+      "BADGE": "Password recovery",
+      "TITLE": "We'll send you a temporary password",
+      "DESC": "Enter your email. If it exists, you'll receive a temporary password to sign in and change it.",
+      "EMAIL_LABEL": "Email",
+      "EMAIL_PLACEHOLDER": "you@gmail.com",
+      "SEND": "Send",
+      "SENDING": "Sending…",
+      "BACK_LOGIN": "Back to login",
+      "GO_CATALOG": "Catalog"
+    },
+    "CHANGE_PASSWORD": {
+      "BADGE": "Security",
+      "TITLE": "Change your password",
+      "DESC": "If you received a temporary password, change it now.",
+      "NEW_PASSWORD": "New password",
+      "CONFIRM": "Confirm",
+      "MISMATCH": "Passwords do not match.",
+      "UPDATE": "Update",
+      "UPDATING": "Updating…",
+      "GO_CATALOG": "Catalog",
+      "GO_LOGIN": "Login"
+    },
+    "REGISTER": {
+      "BADGE": "RF2 • Register",
+      "TITLE": "Create your account",
+      "DESC": "Registration with validation and JWT response ready to use.",
+      "FULLNAME": "Full name",
+      "FULLNAME_PLACEHOLDER": "Brian Novoa",
+      "EMAIL": "Email",
+      "EMAIL_PLACEHOLDER": "you@email.com",
+      "PASSWORD": "Password",
+      "CONFIRM": "Confirm",
+      "CREATE": "Create account",
+      "CREATING": "Creating…",
+      "HAVE_ACCOUNT": "I already have an account",
+      "GO_CATALOG": "Go to catalog",
+      "MISMATCH": "Passwords do not match.",
+      "INCLUDES": "Includes",
+      "BEST_PRACTICES": "Best practices",
+      "BP_1": "Hashed password (BCrypt)",
+      "BP_2": "JWT with configurable expiration",
+      "BP_3": "Robust validation (Bean Validation)",
+      "BP_4": "Consistent JSON errors"
+    },
+    "COMMON": {
+      "FORGOT_GENERIC": "If the email exists, you will receive a temporary password shortly.",
+      "CHANGE_SUCCESS": "Password updated successfully.",
+      "UNEXPECTED": "An unexpected error occurred."
+    }
+  },
+  "LOGIN_RIGHT": {
+    "TIP": "Tip",
+    "DEMO_TITLE": "Demo account",
+    "DEMO_DESC": "Register and browse the “Food Delivery App” style catalog. The catalog is public, but login validates JWT."
+  }
+}

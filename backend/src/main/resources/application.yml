@@ -1,0 +1,65 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/gourmet_food
+    username: gourmet
+    password: Brian1994
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ${GMAIL_USER}
+    password: ${GMAIL_APP_PASSWORD}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          ssl:
+            trust: smtp.gmail.com
+          connectiontimeout: 5000
+          timeout: 5000
+          writetimeout: 5000
+
+  jpa:
+    defer-datasource-initialization: true
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+    properties:
+      hibernate:
+        format_sql: true
+
+  sql:
+    init:
+      mode: never
+      encoding: UTF-8
+
+  main:
+    banner-mode: "off"
+
+logging:
+  level:
+    org.springframework.security: INFO
+
+app:
+  mail:
+    enabled: true
+    from: ${APP_MAIL_FROM:${GMAIL_USER}}
+
+  security:
+    jwt:
+      secret: "8tiYtwBxdKWFW8pO3hayEO4ubMBDILIoeVLCQrek2zj3XqQq0WKaI37OdHUYN5CarG4EXovmS2AsbHyRh9wTYA=="
+      expiration-minutes: 120
+    password-reset:
+      token-ttl-minutes: 30
+      return-token-in-response: false
+
+  cors:
+    allowed-origins:
+      - "http://localhost:4200"
+      - "http://127.0.0.1:4200"

@@ -1,0 +1,129 @@
+{
+  "NAV": {
+    "CATALOG": "Catálogo",
+    "LOGIN": "Entrar",
+    "LOGOUT": "Sair",
+    "GREETING": "Olá, {{name}}",
+    "LANG_ES": "ES",
+    "LANG_EN": "EN",
+    "LANG_PT": "PT"
+  },
+  "BRAND": {
+    "TAGLINE": "Food Delivery",
+    "NAME": "Gourmet"
+  },
+  "FOOTER": {
+    "COPYRIGHT": "© {{year}} Gourmet",
+    "TAGLINE": "Fast Food Style • Minimal • Smooth"
+  },
+  "CATALOG": {
+    "TITLE": "Catálogo Gourmet",
+    "SUBTITLE": "Explore hambúrgueres gourmet, bebidas artesanais, sobremesas, carnes premium e pratos à la carte.",
+    "SEARCH_LABEL": "Buscar",
+    "SEARCH_PLACEHOLDER": "Trufa, cheesecake, ramen…",
+    "FILTER_LABEL": "Filtrar",
+    "ALL": "Tudo",
+    "RESULTS": "resultados",
+    "HINT": "Hover + transições • Grid responsivo",
+    "NO_RESULTS_TITLE": "Sem resultados",
+    "NO_RESULTS_DESC": "Tente outro termo ou categoria."
+  },
+  "CATEGORY": {
+    "BURGER": "Hambúrguer",
+    "DRINK": "Bebida",
+    "DESSERT": "Sobremesa",
+    "PREMIUM_MEAT": "Carne Premium",
+    "MAIN_COURSE": "À la carte"
+  },
+  "CATEGORY_PLURAL": {
+    "BURGER": "Hambúrgueres",
+    "DRINK": "Bebidas",
+    "DESSERT": "Sobremesas",
+    "PREMIUM_MEAT": "Carnes",
+    "MAIN_COURSE": "À la carte"
+  },
+  "PRODUCT": {
+    "AVAILABLE": "Disponível",
+    "NOT_AVAILABLE": "Indisponível",
+    "VIEW_DETAIL": "Ver detalhes →",
+    "ADD": "Adicionar",
+    "CLOSE": "Fechar"
+  },
+  "AUTH": {
+    "LOGIN": {
+      "TITLE": "Acesse sua conta",
+      "SUBTITLE": "Informe suas credenciais para gerenciar seus pedidos.",
+      "EMAIL": "E-mail",
+      "EMAIL_PLACEHOLDER": "voce@email.com",
+      "PASSWORD": "Senha",
+      "BUTTON": "Entrar",
+      "PROCESSING": "Processando…",
+      "FORGOT": "Esqueci minha senha",
+      "CREATE_ACCOUNT": "Criar conta",
+      "INVALID_CREDENTIALS": "Credenciais inválidas"
+    },
+    "FORGOT_MODAL": {
+      "BADGE": "RF3 • Recuperação",
+      "TITLE": "Redefinir senha",
+      "DESC": "Informe seu e-mail. Enviaremos uma senha temporária.",
+      "EMAIL_LABEL": "E-mail",
+      "SEND": "Enviar instruções",
+      "SENDING": "Enviando..."
+    },
+    "FORGOT_PAGE": {
+      "BADGE": "Recuperar senha",
+      "TITLE": "Enviaremos uma senha temporária",
+      "DESC": "Informe seu e-mail. Se existir, você receberá uma senha temporária para entrar e alterá-la.",
+      "EMAIL_LABEL": "E-mail",
+      "EMAIL_PLACEHOLDER": "voce@gmail.com",
+      "SEND": "Enviar",
+      "SENDING": "Enviando…",
+      "BACK_LOGIN": "Voltar ao login",
+      "GO_CATALOG": "Catálogo"
+    },
+    "CHANGE_PASSWORD": {
+      "BADGE": "Segurança",
+      "TITLE": "Altere sua senha",
+      "DESC": "Se você recebeu uma senha temporária, altere-a agora.",
+      "NEW_PASSWORD": "Nova senha",
+      "CONFIRM": "Confirmar",
+      "MISMATCH": "As senhas não coincidem.",
+      "UPDATE": "Atualizar",
+      "UPDATING": "Atualizando…",
+      "GO_CATALOG": "Catálogo",
+      "GO_LOGIN": "Login"
+    },
+    "REGISTER": {
+      "BADGE": "RF2 • Cadastro",
+      "TITLE": "Crie sua conta",
+      "DESC": "Cadastro com validação e resposta JWT pronta para uso.",
+      "FULLNAME": "Nome completo",
+      "FULLNAME_PLACEHOLDER": "Brian Novoa",
+      "EMAIL": "E-mail",
+      "EMAIL_PLACEHOLDER": "voce@email.com",
+      "PASSWORD": "Senha",
+      "CONFIRM": "Confirmar",
+      "CREATE": "Criar conta",
+      "CREATING": "Criando…",
+      "HAVE_ACCOUNT": "Já tenho conta",
+      "GO_CATALOG": "Ir ao catálogo",
+      "MISMATCH": "As senhas não coincidem.",
+      "INCLUDES": "Inclui",
+      "BEST_PRACTICES": "Boas práticas",
+      "BP_1": "Senha com hash (BCrypt)",
+      "BP_2": "JWT com expiração configurável",
+      "BP_3": "Validação robusta (Bean Validation)",
+      "BP_4": "Erros JSON consistentes"
+    },
+    "COMMON": {
+      "FORGOT_GENERIC": "Se o e-mail existir, você receberá uma senha temporária em breve.",
+      "CHANGE_SUCCESS": "Senha atualizada com sucesso.",
+      "UNEXPECTED": "Ocorreu um erro inesperado."
+    }
+  },
+  "LOGIN_RIGHT": {
+    "TIP": "Dica",
+    "DEMO_TITLE": "Conta demo",
+    "DEMO_DESC": "Cadastre-se e navegue no catálogo estilo “Food Delivery App”. O catálogo é público, mas o login valida JWT."
+  }
+}

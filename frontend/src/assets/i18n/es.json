@@ -1,0 +1,129 @@
+{
+  "NAV": {
+    "CATALOG": "Catálogo",
+    "LOGIN": "Entrar",
+    "LOGOUT": "Salir",
+    "GREETING": "Hola, {{name}}",
+    "LANG_ES": "ES",
+    "LANG_EN": "EN",
+    "LANG_PT": "PT"
+  },
+  "BRAND": {
+    "TAGLINE": "Food Delivery",
+    "NAME": "Gourmet"
+  },
+  "FOOTER": {
+    "COPYRIGHT": "© {{year}} Gourmet",
+    "TAGLINE": "Fast Food Style • Minimal • Smooth"
+  },
+  "CATALOG": {
+    "TITLE": "Catálogo Gourmet",
+    "SUBTITLE": "Explora hamburguesas gourmet, bebidas artesanales, postres, carnes premium y platos a la carta.",
+    "SEARCH_LABEL": "Buscar",
+    "SEARCH_PLACEHOLDER": "Trufa, cheesecake, ramen…",
+    "FILTER_LABEL": "Filtrar",
+    "ALL": "Todo",
+    "RESULTS": "resultados",
+    "HINT": "Hover + transiciones • Grid responsivo",
+    "NO_RESULTS_TITLE": "Sin resultados",
+    "NO_RESULTS_DESC": "Prueba con otro término o categoría."
+  },
+  "CATEGORY": {
+    "BURGER": "Hamburguesa",
+    "DRINK": "Bebida",
+    "DESSERT": "Postre",
+    "PREMIUM_MEAT": "Carne Premium",
+    "MAIN_COURSE": "A la Carta"
+  },
+  "CATEGORY_PLURAL": {
+    "BURGER": "Hamburguesas",
+    "DRINK": "Bebidas",
+    "DESSERT": "Postres",
+    "PREMIUM_MEAT": "Carnes",
+    "MAIN_COURSE": "A la Carta"
+  },
+  "PRODUCT": {
+    "AVAILABLE": "Disponible",
+    "NOT_AVAILABLE": "No disponible",
+    "VIEW_DETAIL": "Ver detalle →",
+    "ADD": "Agregar",
+    "CLOSE": "Cerrar"
+  },
+  "AUTH": {
+    "LOGIN": {
+      "TITLE": "Accede a tu cuenta",
+      "SUBTITLE": "Ingresa tus credenciales para gestionar tus pedidos.",
+      "EMAIL": "Correo",
+      "EMAIL_PLACEHOLDER": "tu@email.com",
+      "PASSWORD": "Contraseña",
+      "BUTTON": "Entrar",
+      "PROCESSING": "Procesando…",
+      "FORGOT": "Olvidé mi contraseña",
+      "CREATE_ACCOUNT": "Crear cuenta",
+      "INVALID_CREDENTIALS": "Credenciales inválidas"
+    },
+    "FORGOT_MODAL": {
+      "BADGE": "RF3 • Forgot Password",
+      "TITLE": "Restablecer contraseña",
+      "DESC": "Ingresa tu correo. Te enviaremos una contraseña temporal.",
+      "EMAIL_LABEL": "Correo electrónico",
+      "SEND": "Enviar instrucciones",
+      "SENDING": "Enviando..."
+    },
+    "FORGOT_PAGE": {
+      "BADGE": "Recuperar contraseña",
+      "TITLE": "Te enviaremos una contraseña temporal",
+      "DESC": "Ingresa tu correo. Si existe, recibirás una contraseña temporal para iniciar sesión y cambiarla.",
+      "EMAIL_LABEL": "Correo",
+      "EMAIL_PLACEHOLDER": "tuemail@gmail.com",
+      "SEND": "Enviar",
+      "SENDING": "Enviando…",
+      "BACK_LOGIN": "Volver al login",
+      "GO_CATALOG": "Catálogo"
+    },
+    "CHANGE_PASSWORD": {
+      "BADGE": "Seguridad",
+      "TITLE": "Cambia tu contraseña",
+      "DESC": "Si recibiste una contraseña temporal, cámbiala ahora.",
+      "NEW_PASSWORD": "Nueva contraseña",
+      "CONFIRM": "Confirmar",
+      "MISMATCH": "Las contraseñas no coinciden.",
+      "UPDATE": "Actualizar",
+      "UPDATING": "Actualizando…",
+      "GO_CATALOG": "Catálogo",
+      "GO_LOGIN": "Login"
+    },
+    "REGISTER": {
+      "BADGE": "RF2 • Registro",
+      "TITLE": "Crea tu cuenta",
+      "DESC": "Registro con validación y respuesta JWT lista para usar.",
+      "FULLNAME": "Nombre completo",
+      "FULLNAME_PLACEHOLDER": "Brian Novoa",
+      "EMAIL": "Correo",
+      "EMAIL_PLACEHOLDER": "tu@email.com",
+      "PASSWORD": "Contraseña",
+      "CONFIRM": "Confirmar",
+      "CREATE": "Crear cuenta",
+      "CREATING": "Creando…",
+      "HAVE_ACCOUNT": "Ya tengo cuenta",
+      "GO_CATALOG": "Ir al catálogo",
+      "MISMATCH": "Las contraseñas no coinciden.",
+      "INCLUDES": "Incluye",
+      "BEST_PRACTICES": "Buenas prácticas",
+      "BP_1": "Contraseña hasheada (BCrypt)",
+      "BP_2": "JWT con expiración configurable",
+      "BP_3": "Validación robusta (Bean Validation)",
+      "BP_4": "Errores JSON consistentes"
+    },
+    "COMMON": {
+      "FORGOT_GENERIC": "Si el correo existe, recibirás una contraseña temporal en breve.",
+      "CHANGE_SUCCESS": "Contraseña actualizada correctamente.",
+      "UNEXPECTED": "Ocurrió un error inesperado."
+    }
+  },
+  "LOGIN_RIGHT": {
+    "TIP": "Tip",
+    "DEMO_TITLE": "Cuenta demo",
+    "DEMO_DESC": "Regístrate y navega el catálogo tipo “Food Delivery App”. El catálogo es público, pero el login valida JWT."
+  }
+}
